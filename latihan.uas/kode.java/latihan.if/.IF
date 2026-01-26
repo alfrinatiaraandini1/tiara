@@ -1,0 +1,22 @@
+using System;
+
+public class Program
+{
+    public static void main()
+    {
+        int nilai = 85;
+
+        if (nilai >= 90)
+        {
+            Console.WriteLine("Predikat: A");
+        }
+        else if (nilai >= 75)
+        {
+            Console.WriteLine("Predikat: B");
+        }
+        else
+        {
+            Console.WriteLine("Predikat: C");
+        }
+    }
+}
